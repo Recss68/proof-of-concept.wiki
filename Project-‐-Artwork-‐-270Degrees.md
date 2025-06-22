@@ -3,21 +3,21 @@ Project - Artwork - 270Degrees
 ## Performance Audit
 
 ### 1. Lighthouse Performance Test
-* Home
+* Home <br>
 ![image](https://github.com/user-attachments/assets/58dbff9a-1c82-4be3-bfd2-c9de8cfb73d0)
-Geslaagde Controles
+* Geslaagde Controles
 ![image](https://github.com/user-attachments/assets/555f4a08-9656-4573-8b8f-7f02f480a729)
-* Art 
+* Art <br>
 ![image](https://github.com/user-attachments/assets/39f10304-f31d-45d8-8027-4baa14c1a35e)
-Geslaagde Controles
+* Geslaagde Controles
 ![image](https://github.com/user-attachments/assets/b890a5ea-8afc-4804-9325-17af5320759a)
-* Details ( algemeen lage score ivm 3D viewer, was ook bij een medestudent die aan dit project werkte )
+* Details ( algemeen lage score ivm 3D viewer, was ook bij een medestudent die aan dit project werkte ) <br>
 ![image](https://github.com/user-attachments/assets/614dcb4e-1a83-4b85-bb48-93a2fbaf65f8)
-Geslaagde Controles
+* Geslaagde Controles
 ![image](https://github.com/user-attachments/assets/0ebd3331-fc83-4fbc-bd43-7de74f37e3b4)
-* Favorites
+* Favorites <br>
 ![image](https://github.com/user-attachments/assets/2264aba9-2176-4da2-b324-aaf092ab642b)
-Geslaagde Controles
+* Geslaagde Controles
 ![image](https://github.com/user-attachments/assets/3ca2bcdd-da5d-4163-b3ec-635b670def6f)
 
 > Problemen
