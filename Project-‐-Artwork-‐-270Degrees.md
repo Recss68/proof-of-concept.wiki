@@ -69,8 +69,6 @@ Project - Artwork - 270Degrees
 
 > Veel pagina’s hebben vertraging door grote of niet-geoptimaliseerde afbeeldingen, ongebruikte CSS/JS, en traag ladende scripts. Verbeterpunten zijn: afbeeldingen verkleinen en als WebP aanbieden, `width` en `height` instellen, serverreactietijd verkorten, blokkerende scripts vermijden, en browsercache correct instellen.
 
-Laat me weten als je er ook iconen, kleuren of scorebalkjes aan wilt toevoegen voor visuele duidelijkheid.
-
 
 ### 2. PageSpeed Insights
 
